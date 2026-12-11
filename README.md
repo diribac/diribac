@@ -20,9 +20,20 @@ I breed sorghum for disease resistance, stress resilience, and grain quality, co
 
 ## 📚 Selected publications
 
-- Elias M, **Chere D**, Lule D, Serba D, Tirfessa A, Gelmesa D, Tesso T, Bantte K, Menamo TM (2024). Multi-locus genome-wide association study reveal genomic regions underlying root system architecture traits in Ethiopian sorghum germplasm. *The Plant Genome* 17(2): e20436. [doi:10.1002/tpg2.20436](https://doi.org/10.1002/tpg2.20436)<br>🏆 *Wiley Top Cited Article 2025*
-- RNA-Seq analysis reveals early defense activation and responses associated with resistance to *Fusarium thapsinum* stalk infection in sorghum (2026). *BMC Genomics*. <!-- TODO: add full author list and DOI link -->
-- Sorghum hybrids with improved grain protein and essential amino acids: Implications for nutritional security (2026, accepted). <!-- TODO: confirm journal name; add DOI when published -->
+**Journal articles**
+
+- Tesso T, Serba D, Tirfessa A, Bejiga T, Bekele A, Teressa T, Belaineh Y, … **Chere D**, et al. (2026). [Sorghum hybrids with improved grain protein and essential amino acids: Implications for nutritional security](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=E4BavlcAAAAJ&citation_for_view=E4BavlcAAAAJ:roLk4NBRz8UC). *Crop Science* 66(5): e70365.
+- Ketema K, Perumal R, Little CR, Marla S, Liu S, **Chere D**, Belaineh YG, et al. (2026). [RNA-Seq analysis reveals early defense activation and responses associated with resistance to *Fusarium thapsinum* stalk infection in sorghum](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=E4BavlcAAAAJ&citation_for_view=E4BavlcAAAAJ:eQOLeE2rZwMC). *BMC Genomics*.
+- Elias M, **Chere D**, Lule D, Serba D, Tirfessa A, Gelmesa D, Tesso T, Bantte K, Menamo TM (2024). [Multi-locus genome-wide association study reveal genomic regions underlying root system architecture traits in Ethiopian sorghum germplasm](https://doi.org/10.1002/tpg2.20436). *The Plant Genome* 17(2): e20436.<br>🏆 *Wiley Top Cited Article 2025*
+
+**Dissertation**
+
+- **Chere DH** (2023). [Genetic analysis of sorghum (*Sorghum bicolor* (L.) Moench ssp.) for resistance to anthracnose (*Colletotrichum sublineolum*) and grain mold diseases](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=E4BavlcAAAAJ&citation_for_view=E4BavlcAAAAJ:WF5omc3nYNoC). Ph.D. dissertation, Kansas State University.
+
+**Conference presentations**
+
+- **Chere D**, Perumal R, Little C, Liu S, Tesso T (2024). Genome-wide association study of sorghum anthracnose disease (*Colletotrichum sublineolum*): Unraveling genetic variations and disease associations. *Sorghum Improvement Conference of North America*.
+- Tesso TT, Serba DD, Tirfessa A, Bejiga T, Teressa T, Bekele A, Ketema K, et al., incl. **Chere D** (2024). High protein sorghums for improved health and productivity among smallholder communities. *ASA, CSSA, SSSA International Annual Meeting*.
 
 ➡️ Full list on [Google Scholar](https://scholar.google.com/citations?user=E4BavlcAAAAJ&hl=en)
 
