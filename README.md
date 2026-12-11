@@ -6,6 +6,11 @@ I am a plant breeder and geneticist with a Ph.D. in Agronomy (Plant Breeding) fr
 
 I am particularly interested in translating genetic and genomic discoveries into practical tools and breeding strategies that improve crop productivity, resilience, and food security.
 
+## 📚 Academic Profiles
+
+- 🎓 [Google Scholar – Diriba Chere](https://scholar.google.com/citations?user=E4BavlcAAAAJ&hl=en)
+- 💻 [GitHub – diribac](https://github.com/diribac)
+
 ## 🔬 Research Interests
 
 - Sorghum breeding and genetics
