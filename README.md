@@ -56,6 +56,7 @@ I breed sorghum for disease resistance, stress resilience, and grain quality, co
 | [gwas-pipeline](https://github.com/diribac/gwas-pipeline) | SNP QC → PCA & kinship → GLM vs mixed model (LOCO) → Manhattan/QQ plots → candidate regions, automated with GitHub Actions | ✅ Live |
 | [genomic-selection-toolkit](https://github.com/diribac/genomic-selection-toolkit) | GBLUP, RKHS and marker-assisted GBLUP compared by repeated cross-validation and leave-one-subpopulation-out, automated with GitHub Actions | ✅ Live |
 | [gxe-stability-analysis](https://github.com/diribac/gxe-stability-analysis) | G×E for hybrid trials: AMMI, GGE which-won-where, stability indices (Finlay–Wilkinson, Eberhart–Russell, WAASY), mixed and factor-analytic models, mega-environments | ✅ Live |
+| [line-tester-analysis](https://github.com/diribac/line-tester-analysis) | Line × tester analysis for hybrid breeding: GCA/SCA effects, gene action (Baker's ratio), mid-parent, better-parent and standard heterosis, heterotic grouping | ✅ Live |
 
 *All example datasets here are simulated or openly licensed — no unpublished program data.*
 
