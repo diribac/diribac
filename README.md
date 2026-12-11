@@ -46,15 +46,15 @@ I breed sorghum for disease resistance, stress resilience, and grain quality, co
 
 **Current:** R · SAS · experimental design (RCBD, alpha-lattice, multi-environment trials) · drone imaging & field sensors
 
-**Learning:** Python · Git & GitHub · reproducible workflows (R Markdown / Quarto)
+**Learning:** Python · Git & GitHub · GitHub Actions · reproducible workflows (R Markdown / Quarto)
 
-## 🚧 Projects on this profile
+## 🧪 Projects
 
 | Project | What it does | Status |
 |---|---|---|
 | [sorghum-breeding-data-analysis](https://github.com/diribac/sorghum-breeding-data-analysis) | Multi-environment trial analysis in R & Python: ANOVA, variance components, heritability, trait correlations, G×E plots | ✅ Live |
 | [gwas-pipeline](https://github.com/diribac/gwas-pipeline) | SNP QC → PCA & kinship → GLM vs mixed model (LOCO) → Manhattan/QQ plots → candidate regions, automated with GitHub Actions | ✅ Live |
-| `genomic-selection-toolkit` | Genomic prediction models and cross-validation | Planned |
+| [genomic-selection-toolkit](https://github.com/diribac/genomic-selection-toolkit) | GBLUP, RKHS and marker-assisted GBLUP compared by repeated cross-validation and leave-one-subpopulation-out, automated with GitHub Actions | ✅ Live |
 
 *All example datasets here are simulated or openly licensed — no unpublished program data.*
 
