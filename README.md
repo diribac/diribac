@@ -55,6 +55,7 @@ I breed sorghum for disease resistance, stress resilience, and grain quality, co
 | [sorghum-breeding-data-analysis](https://github.com/diribac/sorghum-breeding-data-analysis) | Multi-environment trial analysis in R & Python: ANOVA, variance components, heritability, trait correlations, G×E plots | ✅ Live |
 | [gwas-pipeline](https://github.com/diribac/gwas-pipeline) | SNP QC → PCA & kinship → GLM vs mixed model (LOCO) → Manhattan/QQ plots → candidate regions, automated with GitHub Actions | ✅ Live |
 | [genomic-selection-toolkit](https://github.com/diribac/genomic-selection-toolkit) | GBLUP, RKHS and marker-assisted GBLUP compared by repeated cross-validation and leave-one-subpopulation-out, automated with GitHub Actions | ✅ Live |
+| [gxe-stability-analysis](https://github.com/diribac/gxe-stability-analysis) | G×E for hybrid trials: AMMI, GGE which-won-where, stability indices (Finlay–Wilkinson, Eberhart–Russell, WAASY), mixed and factor-analytic models, mega-environments | ✅ Live |
 
 *All example datasets here are simulated or openly licensed — no unpublished program data.*
 
