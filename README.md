@@ -1,60 +1,58 @@
 # Hi, I'm Diriba Chere 👋
 
-**Plant Breeding | Genetics | Genomics | Bioinformatics**
+**Plant Breeder & Quantitative Geneticist** · Postdoctoral Fellow, Department of Agronomy, Kansas State University
 
-I am a plant breeder and geneticist with a Ph.D. in Agronomy (Plant Breeding) from Kansas State University. My research focuses on developing improved, climate-resilient, and nutritionally enhanced crops through plant breeding, genetics, and genomics.
+I breed sorghum for disease resistance, stress resilience, and grain quality, combining multi-environment field trials with genomics (GWAS, genomic selection, RNA-Seq). I've spent two decades in crop improvement, from wheat breeding in Ethiopia to hybrid sorghum development in the U.S., and I use this space to share reproducible analysis workflows for plant breeding.
 
-I am particularly interested in translating genetic and genomic discoveries into practical tools and breeding strategies that improve crop productivity, resilience, and food security.
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=E4BavlcAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3040--284X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3040-284X)
+[![K-State Experts](https://img.shields.io/badge/K--State-Expert_Profile-512888)](https://experts.ksu.edu/diriba.chere)
 
-## 📚 Academic Profiles
+---
 
-- 🎓 [Google Scholar – Diriba Chere](https://scholar.google.com/citations?user=E4BavlcAAAAJ&hl=en)
-- 💻 [GitHub – diribac](https://github.com/diribac)
+## 🔬 Research focus
 
-## 🔬 Research Interests
+- **Disease resistance breeding** — anthracnose, grain mold, Fusarium stalk rot
+- **Hybrid development** — parental line development and multi-environment hybrid evaluation
+- **Grain quality** — high-protein, food-grade, and waxy sorghum
+- **Genomics-assisted breeding** — GWAS, genomic selection, marker-assisted selection, transcriptomics
+- **Stress resilience** — drought tolerance, root system architecture, G×E and yield stability
 
-- Sorghum breeding and genetics
-- Genome-wide association studies (GWAS)
-- Genomic selection and quantitative genetics
-- Disease resistance and stress tolerance
-- Drought tolerance and yield stability
-- Genotype × environment interactions
-- Crop improvement and nutritional quality
-- Molecular breeding and bioinformatics
+## 📚 Selected publications
 
-## 💻 Computational Skills
+- Elias M, **Chere D**, Lule D, Serba D, Tirfessa A, Gelmesa D, Tesso T, Bantte K, Menamo TM (2024). Multi-locus genome-wide association study reveal genomic regions underlying root system architecture traits in Ethiopian sorghum germplasm. *The Plant Genome* 17(2): e20436. [doi:10.1002/tpg2.20436](https://doi.org/10.1002/tpg2.20436)<br>🏆 *Wiley Top Cited Article 2025*
+- RNA-Seq analysis reveals early defense activation and responses associated with resistance to *Fusarium thapsinum* stalk infection in sorghum (2026). *BMC Genomics*. <!-- TODO: add full author list and DOI link -->
+- Sorghum hybrids with improved grain protein and essential amino acids: Implications for nutritional security (2026, accepted). <!-- TODO: confirm journal name; add DOI when published -->
 
-I am building my computational research skills in:
+➡️ Full list on [Google Scholar](https://scholar.google.com/citations?user=E4BavlcAAAAJ&hl=en)
 
-- **R:** Statistical genetics, data analysis, and visualization
-- **Python:** Data processing, automation, and bioinformatics
-- **Git & GitHub:** Version control and reproducible research
-- **Bioinformatics:** Genomic data analysis and computational breeding
+## 🌾 Breeding impact
 
-## 🌱 Research Projects
+- Contributed to parental lines used in commercial **SmartCAT** sorghum hybrids (Kansas State University × Ohlde Seeds)
+- Prior breeding roles with **CIMMYT** (East & Southern Africa) and the **Ethiopian Institute of Agricultural Research** (wheat breeder and cereals team leader)
 
-I plan to develop and share reproducible research workflows and tools related to:
+## 🛠️ Tools
 
-- GWAS and genetic analysis in sorghum
-- Genomic selection and breeding-value prediction
-- Multi-environment trial analysis
-- Plant breeding data management
-- Statistical analysis and visualization
+**Current:** R · SAS · experimental design (RCBD, alpha-lattice, multi-environment trials) · drone imaging & field sensors
 
-## 📚 Academic Background
+**Learning:** Python · Git & GitHub · reproducible workflows (R Markdown / Quarto)
 
-- **Ph.D. in Agronomy (Plant Breeding)** — Kansas State University
-- Research experience in sorghum breeding, genetics, field evaluation, and genomic analysis.
+## 🚧 Projects on this profile
 
-## 🎯 Current Learning Goals
+| Project | What it does | Status |
+|---|---|---|
+| `sorghum-breeding-data-analysis` | Field trial analysis in R & Python: data cleaning, ANOVA, heritability, trait correlations, plots | Coming next |
+| `gwas-pipeline` | SNP QC → association mapping → candidate genes → Manhattan plots | Planned |
+| `genomic-selection-toolkit` | Genomic prediction models and cross-validation | Planned |
 
-- Develop proficiency in R and Python.
-- Learn reproducible computational research practices.
-- Build bioinformatics and plant-breeding analysis tools.
-- Share well-documented, reusable research projects.
+*All example datasets here are simulated or openly licensed — no unpublished program data.*
 
-## 🤝 Collaboration
+## 🎓 Education
 
-I welcome opportunities to collaborate on plant breeding, crop genetics, genomics, bioinformatics, and computational agriculture.
+- **Ph.D.** Agronomy (Plant Breeding), Kansas State University, 2023
+- **M.S.** Plant Breeding, Haramaya University, Ethiopia, 2009
+- **B.S.** Plant Sciences, Haramaya University, Ethiopia, 2002
 
-**Let's connect and advance crop improvement through science and technology!**
+## 🤝 Let's connect
+
+Open to collaboration on sorghum genetics, disease resistance, genomic selection, and computational breeding tools.
