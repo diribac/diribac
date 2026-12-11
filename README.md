@@ -52,7 +52,7 @@ I breed sorghum for disease resistance, stress resilience, and grain quality, co
 
 | Project | What it does | Status |
 |---|---|---|
-| `sorghum-breeding-data-analysis` | Field trial analysis in R & Python: data cleaning, ANOVA, heritability, trait correlations, plots | Coming next |
+| [sorghum-breeding-data-analysis](https://github.com/diribac/sorghum-breeding-data-analysis) | Multi-environment trial analysis in R & Python: ANOVA, variance components, heritability, trait correlations, G×E plots | ✅ Live |
 | `gwas-pipeline` | SNP QC → association mapping → candidate genes → Manhattan plots | Planned |
 | `genomic-selection-toolkit` | Genomic prediction models and cross-validation | Planned |
 
